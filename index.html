@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cesca</title>
+<meta name="description" content="cesca. plain words on a page, plus objects.">
+<meta property="og:title" content="cesca">
+<meta property="og:description" content="plain words on a page, plus objects. medicine, neuroscience and art, from milan and everywhere else.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23007a3d'/%3E%3Ctext x='50' y='63' font-family='Georgia,serif' font-size='34' fill='%23ffffff' text-anchor='middle'%3Ec%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=2">
+<script src="js/data.js?v=2" defer></script>
+<script src="js/app.js?v=2" defer></script>
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <a href="#/home" class="wordmark">cesca</a>
+    <nav class="site-nav" aria-label="main">
+      <a href="#/home" data-nav="home">home</a>
+      <a href="#/where" data-nav="where">where</a>
+      <a href="#/cases" data-nav="cases">case files</a>
+      <a href="#/caffe" data-nav="caffe">caffé</a>
+    </nav>
+    <span class="year">2026©</span>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="view" data-view="home" hidden>
+    <div style="animation:appear .25s ease">
+      <p style="max-width:46ch;margin:42px 0 6px">welcome to the thousandth reiteration of my personal corner of the internet. happy to have you here.</p>
+      <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 18px 26px; margin: 38px auto 0; padding: 22px 30px; border: 1px solid #e7e5dc; border-radius: 12px; width: 560px; max-width: 100%; min-height: 151px">
+        <span style="font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#007a3d">i'm currently reading:</span>
+        <div class="covers" data-reading></div>
+      </div>
+      <ul style="list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:44px 0 6px">
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/mystory" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">01.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/cesca-lowpoly.png" alt="low-poly illustration of cesca" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">mystory</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/interests" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">02.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/shore.png" alt="figure standing at the shore" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">people i admire</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/tools" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">03.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/paint-tube.png" alt="crushed paint tube labelled hope" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;transition:transform .35s ease;width:auto;height:100%"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">tools i love</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/projects" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">04.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/manuscript.png" alt="a hand leafing through an old manuscript" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">the modern renaissance</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/coaching" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">05.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/eye.png" alt="close-up of a blue eye" style="max-height:clamp(46px,12vw,72px);max-width:min(98px,24vw);object-fit:contain;display:block;transition:transform .35s ease;width:auto;height:100%"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">coaching</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/essays" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">06.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/papers.png" alt="stack of aged notebook papers" style="max-height:clamp(50px,14vw,96px);max-width:min(120px,28vw);object-fit:contain;display:block;opacity:.85;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">essays</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/library" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">07.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/snoopy.png" alt="snoopy reading a book" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;opacity:.85;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">library</span>
+        </a></li>
+        <li style="flex:0 1 auto;width:calc(25% - 3px);min-width:132px"><a class="home-tile" href="#/meaning" style="position:relative;height:clamp(132px,30vw,182px);display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <span class="tile-num" style="position:absolute;top:6px;left:8px;font-size:11px;font-weight:500;color:#007a3d">08.</span>
+          <span style="width:100%;height:clamp(76px,20vw,124px);display:flex;align-items:center;justify-content:center"><img src="assets/img/tiles/future-of-meaning.jpg" alt="alpine valley with a still lake under snowy peaks" style="max-height:clamp(64px,18vw,124px);max-width:min(152px,34vw);object-fit:contain;display:block;transition:transform .35s ease"></span>
+          <span style="position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:clamp(9.5px,2.6vw,11px);line-height:1.3;color:#8f8e88" class="tile-label">future of meaning</span>
+        </a></li>
+      </ul>
+      <p style="font-size:11.5px;line-height:1.85;color:#007a3d;text-align:center;max-width:580px;margin:14px auto 0">01. mystory, absurdly short or papyrus-length, your choice · 02. people i admire, constantly expanding, and people i'd love to meet · 03. tools i love using that i'd die for · 04. the modern renaissance · 05. coaching · 06. essays, also on substack · 07. library, everything i've read &amp; what you think i should read next · 08. future of meaning, a residency for those who write</p>
+    </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="view" data-view="projects" hidden>
+    <div style="animation:appear .25s ease;max-width:60ch">
+      <img src="assets/img/tiles/manuscript.png" alt="a hand leafing through an old manuscript" style="float:right;width:clamp(120px,34vw,230px);margin:44px 0 12px clamp(14px,3vw,22px);shape-outside:margin-box">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 18px">THE MODERN RENAISSANCE</h2>
+      <p class="notice">the modern renaissance is currently on pause while i finish my med school exams.</p>
+      <p style="margin:0 0 14px">in sixteenth-century florence, the powerful kept a <em>studiolo</em>, a cabinet of curiosities. a single small room holding a coral branch, a bird's skull, a mirror, an astrolabe, a painting, a fossil. no discipline was in charge. the room's whole argument was that these things belonged together, and that a person who looked at all of them at once would see something no specialist could.</p>
+      <p style="margin:0 0 14px">florence kept doing it. in 1819 giovan pietro vieusseux opened the <em>gabinetto vieusseux</em> on piazza strozzi: a reading room where scientists, poets, exiles and travellers sat at the same tables with the newspapers of half of europe. it is still open. it is the same idea as the studiolo, only with people instead of objects.</p>
+      <p style="margin:0 0 14px">i think we lost the room, not the instinct.</p>
+      <p style="margin:0 0 14px">austin kleon writes about <em>scenius</em>, the idea he borrows from brian eno: that genius is rarely one person; it's a scene. a group of people making each other better in the same few rooms, at the same time. the renaissance was a scenius. the studiolo was its furniture.</p>
+      <p style="margin:0 0 14px">the modern renaissance is my attempt at both: the cabinet and the scene. a fellowship of very few, carefully chosen, highly multi-passionate people, the ones who refuse to pick one thing and never quite found the room where that was a strength. each of them a curiosity in the cabinet; together, hopefully, a scenius.</p>
+      <p style="margin:0 0 14px">the inner circle stays small on purpose. but the room should give something to everyone standing near it, too: webinars, small gatherings, and events, here and there, for polymaths still looking for their people.</p>
+      <p style="margin:0 0 14px;font-size:12px;color:#8f8e88">the modern renaissance is getting its own website. i'll put the link right here when it's ready.</p>
+      <p style="margin:0 0 18px">if you'd like to hear more, or just have a chat about it, take a little time and get on my calendar.</p>
+      <p style="margin:0 0 22px"><a href="https://calendar.notion.so/meet/cescacentini/m36kc4zaz" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">book a chat →</a></p>
+      <p style="font-size:11.5px;color:#8f8e88;margin:0">follow along: <a href="#" target="_blank" rel="noopener">linkedin</a> · <a href="#" target="_blank" rel="noopener">instagram</a> · substack · twitter&nbsp;</p>
+    </div>
+    </section>
+
+    <!-- ESSAYS -->
+    <section class="view" data-view="essays" hidden>
+    <div style="animation:appear .25s ease;max-width:62ch">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 6px">ESSAYS</h2>
+      <ol style="margin:26px 0 30px;padding-left:22px;display:flex;flex-direction:column;gap:14px">
+        <li><a href="https://thebutterflyeffectbycesca.substack.com/p/scratching-the-creative-itch" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">scratching the creative itch</a> <span style="font-size:11.5px;color:#8f8e88">· november 18th 2026</span></li>
+        <li><a href="https://substack.com/@cescacentini/p-210518667" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">welcome the butterfly effect in your life</a> <span style="font-size:11.5px;color:#8f8e88">· august 10th 2026</span></li>
+      </ol>
+      <p style="margin:0"><a href="https://thebutterflyeffectbycesca.substack.com/" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">read on substack →</a></p>
+    </div>
+    </section>
+
+    <!-- COACHING -->
+    <section class="view" data-view="coaching" hidden>
+    <div style="animation:appear .25s ease;max-width:58ch">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 18px">COACHING</h2>
+      <p style="margin:0 0 14px">a mutual agreement to work together, for three to six months, on a single mental or philosophical problem, usually one tangled up in the polymathic, multi-passionate life.</p>
+      <p style="margin:0 0 14px">the aim is for you to tap into a higher version of yourself, not necessarily a better one.</p>
+      <p style="margin:0 0 14px">it isn't therapy and it isn't consulting. it's closer to thinking alongside someone who takes all of your interests seriously and wants to build a life with you that feels more aligned.</p>
+      <p style="margin:0 0 18px">if that resonates, i will prepare the moka.</p>
+      <p style="margin:0"><a href="https://calendar.notion.so/meet/cescacentini/m36kc4zaz" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">get on my calendar →</a></p>
+    </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section class="view" data-view="interests" hidden>
+    <div style="animation:appear .25s ease">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 6px">PEOPLE I ADMIRE</h2>
+      <p style="color:#8f8e88;font-size:12px;margin:0 0 16px">in no particular order · constantly expanding</p>
+      <ul style="list-style:none;display:flex;flex-direction:column;gap:8px;margin:0 0 14px">
+        <li><a href="https://yanceystrickler.com/" target="_blank" rel="noopener">yancey strickler</a></li>
+        <li><a href="https://www.paulgraham.com/articles.html" target="_blank" rel="noopener">paul graham</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Peggy_Guggenheim" target="_blank" rel="noopener">peggy guggenheim</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Gertrude_Stein" target="_blank" rel="noopener">gertrude stein</a></li>
+        <li><a href="https://www.henrikkarlsson.xyz/" target="_blank" rel="noopener">henrik karlsson</a></li>
+        <li><a href="https://www.everythingisamazing.com/" target="_blank" rel="noopener">mike sowden</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Goliarda_Sapienza" target="_blank" rel="noopener">goliarda sapienza</a></li>
+        <li><a href="https://www.dialectic.fm/" target="_blank" rel="noopener">jackson dahl</a></li>
+        <li><a href="https://www.nathanieldrew.com/" target="_blank" rel="noopener">nathaniel drew</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Sappho" target="_blank" rel="noopener">saffo</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Leonardo_da_Vinci" target="_blank" rel="noopener">leonardo da vinci</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Nikola_Tesla" target="_blank" rel="noopener">nikola tesla</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Richard_Feynman" target="_blank" rel="noopener">richard feynman</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Antonio_Damasio" target="_blank" rel="noopener">antonio damasio</a></li>
+        <li><a href="https://karpathy.ai/" target="_blank" rel="noopener">andrej karpathy</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Clarice_Lispector" target="_blank" rel="noopener">clarice lispector</a></li>
+        <li><a href="https://www.linkedin.com/in/erifili-gounari/" target="_blank" rel="noopener">erifili gounari</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Simone_Weil" target="_blank" rel="noopener">simone weil</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Oriana_Fallaci" target="_blank" rel="noopener">oriana fallaci</a></li>
+      </ul>
+    </div>
+    </section>
+
+    <!-- MYSTORY -->
+    <section class="view" data-view="mystory" hidden>
+    <div style="animation:appear .25s ease">
+      <div style="display:flex;gap:clamp(24px,5vw,44px);align-items:flex-start;margin-top:42px;flex-wrap:wrap">
+        <figure style="flex:0 1 180px;margin:0 auto;text-align:center">
+          <img src="assets/img/tiles/cesca-lowpoly.png" alt="low-poly illustration of cesca, white shirt, black vest, headphones on" style="width:180px;max-width:100%;height:auto;display:block;margin:0 auto">
+          <figcaption style="font-size:11px;color:#b9b7ae;margin-top:10px">polygon count: low · sincerity: high</figcaption>
+        </figure>
+        <div style="flex:1 1 260px;min-width:0;max-width:52ch">
+          <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:0 0 18px">WHO AM I?</h2>
+          <p style="margin:0 0 14px">i'm a medical student at humanitas university, milan, but don't you dare think you'll find me in class or studying for whatever exam we have. you'll find me cornered in one of the big rooms, in a meeting, or discovering something absolutely not fancy, going down a rabbit hole of the most absurd things no one finds interesting (so if you do, please email me).</p>
+          <p style="margin:0 0 14px">other than that: i studied classical music, guitar, for twelve years. started the academy at five, abandoned it (maybe not for good) at seventeen, desperately looking for something that wasn't as strict and soul-crushing.</p>
+          <p style="margin:0 0 14px">i was born in london because my parents are gynecologists and were there for an internship (plus a lot of family drama). neither of them speaks english, which somehow gave me a competitive advantage, something unique. not only is my name absurdly long, i also got the "foreign" sticker. how exciting. i spent the first fifteen years of my life in siena, my middle ages, then moved to florence, my renaissance, in theory and practice. i was very introverted in italy: most of my time went to thinking, writing, drawing, playing music, and trying to understand greek and latin literature, a huge obsession from my classical high-school years.</p>
+          <p style="margin:0 0 14px">it might come as a surprise, but i wanted to be an artist. the relentless direction my parents imposed on me, med school, didn't crush that dream. yes, i entered med school, but i kept my art on the side at all times. i channeled my love and madness toward the neuroscience of creativity, and how neuroscience can be studied across so many disciplines. then, during my third and fourth year, i decided residency wasn't for me. actually, medicine, in the end, wasn't for me at all. i started working in startups, leveraging my proactivity and insane agency, and discovered more and more that amazing things at the edge of beyond already existed or were about to: creative technology, art&nbsp;&amp;&nbsp;science, mixed media. i was flabbergasted. i barely believed such things were real, so i kept them hidden in my heart. until one day, talking to the one and only nathaniel drew, i shyly asked if this feeling, of wanting a new renaissance, was even permitted.</p>
+          <p style="margin:0 0 14px;font-family:Georgia,serif;font-style:italic;color:#007a3d">"of course you can call yourself a renaissance woman. aren't you already?"</p>
+          <p style="margin:0 0 14px">oh yes. yes i was. yes i've always been. and that's how, in august 2025, after entering the residency (online v1), i created the modern renaissance.</p>
+          <p style="margin:0 0 14px">i then started working part-time as founder's associate for generalyst, and full-time, with my heart, soul and body, on the modern renaissance. <br>i worked on it for almost a year, and decided to pause it to focus on my own voice and personal brand before making it something bigger.<br><br>i went to san francisco for 3 months during summer 2026 and it was the most life changing experience. I also had my first psychedelics rituals!<br><br>while being in sf, i worked for the residency, organised tons of events (hackathons, reading rooms, neurotech dinners) and worked as a startup advisor for VLGE AI.<br><br>i'm now finishing my studies, and i plan to graduate in medicine&nbsp;&amp;&nbsp;surgery in june 2027 (you're invited!), potentially working on my creative and scientific projects in my own studio!</p>
+          <p style="font-size:11.5px;color:#8f8e88;margin:0 0 14px"><a href="#" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">my cv (pdf)</a> &nbsp;·&nbsp; <a href="#cv" data-scroll="cv" style="border-bottom:1px solid #007a3d">the timeline below ↓</a> &nbsp;·&nbsp; <a href="#/caffe" style="border-bottom:1px solid #007a3d;cursor:pointer">caffé</a></p>
+          <p style="font-size:11.5px;color:#8f8e88">last updated: july 2026 · v21</p>
+        </div>
+      </div>
+
+      <section id="cv" style="margin-top:60px;border-top:1px solid #e7e5dc;padding-top:32px;scroll-margin-top:20px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 26px">
+          <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:0">curriculum vitae</h2>
+          <a href="#" target="_blank" rel="noopener" style="font-size:11.5px;border-bottom:1px solid #007a3d">download the full cv →</a>
+        </div>
+        <ol style="list-style:none;margin:0;padding:0 0 0 24px;border-left:2px solid #e7e5dc">
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">london</p>
+            <p style="margin:0">born, to two gynecologists on internship.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">siena</p>
+            <p style="margin:0">childhood, my personal middle ages.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">age 5 – 17</p>
+            <p style="margin:0">twelve years of classical guitar at the academy.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">florence</p>
+            <p style="margin:0">discovered ancient greek, latin, philosophy, and my personal obsession for the renaissance has began.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">humanitas university, milan</p>
+            <p style="margin:0">medicine &amp; surgery, rarely in class. Organised event neuro-related, research groups, book clubs and more.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">2024</p>
+            <p style="margin:0">first startups; discovered creative technology and art &amp; science. Organised retreats for founders in Berlin (<a href="https://www.linkedin.com/company/brightdale" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">@Brightdale</a>).</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">2025</p>
+            <p style="margin:0">founder's associate <a href="https://generalyst.com" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">@Generalyst</a> · started building the modern renaissance.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">2026</p>
+            <p style="margin:0">stopped working as a founder's associate <a href="https://generalyst.com" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">@Generalyst</a> · community architect <a href="https://livetheresidency.com" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">@The Residency</a> · worked as a startup advisor <a href="https://vlge.ai" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">@vlge ai</a> · put the work into my own voice and personal brand · three months in san francisco that changed my life, microdosing and my first full psilocybin experience.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">september 2026</p>
+            <p style="margin:0">started coaching <a href="https://essereserena.com" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">essere serena</a> on personal branding · organising a creator residency in collaboration with <a href="https://www.edgecity.live" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">edge city</a> · collaborating on research projects with <a href="https://www.imperial.ac.uk/psychedelic-research-centre/about/" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">imperial college</a>, <a href="https://www.carhartharrislab.com/about" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">ucsf</a> and the <a href="https://advancedconsciousness.org/" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">institute for advanced consciousness studies</a>.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">october 2026</p>
+            <p style="margin:0"><a href="https://www.edgecity.live" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">edge city</a> in india · surfing in morocco.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">november 2026</p>
+            <p style="margin:0">in london, interviewing a researcher at kcl on fnd (functional neurological disorder).</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#007a3d"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#007a3d;margin:0 0 3px">december 2026</p>
+            <p style="margin:0">started working for <a href="https://analoguegroup.org/" target="_blank" rel="noopener" style="border-bottom:1px solid #007a3d">analogue group</a>.</p>
+          </li>
+          <li style="position:relative;padding:0 0 24px 0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#cfcdc4"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8f8e88;margin:0 0 3px">june 2027</p>
+            <p style="margin:0;color:#8f8e88">graduating in medicine &amp; surgery, you're invited.</p>
+          </li>
+          <li style="position:relative;padding:0">
+            <span style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;border:2px solid #cfcdc4;background:#fff"></span>
+            <p style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8f8e88;margin:0 0 3px">after</p>
+            <p style="margin:0;color:#8f8e88">who knows?</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="view" data-view="library" hidden>
+    <div style="animation:appear .25s ease">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 30px;text-align:center">LIBRARY</h2>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:52px">
+        <div class="lib">
+          <p class="label">on the nightstand</p>
+          <div class="night"><div class="covers" data-reading></div></div>
+          <div class="lib-tools" id="lib-tools">
+            <div class="lib-states" id="lib-states" role="group" aria-label="which books"></div>
+            <div class="lib-find">
+              <input id="lib-search" type="search" placeholder="title or author" aria-label="search the library" autocomplete="off">
+              <select id="lib-shelf" aria-label="choose a shelf"></select>
+            </div>
+          </div>
+          <div id="lib-shelves"></div>
+        </div>
+        <div style="width:100%;max-width:420px;border-top:1px solid #e7e5dc;padding-top:34px;display:flex;flex-direction:column;align-items:center">
+          <h3 style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#007a3d;margin:0 0 6px;text-align:center">recommend me one</h3>
+          <p style="font-size:12px;color:#8f8e88;margin:0 0 18px;text-align:center;max-width:34ch">the shelf grows by word of mouth. tell me what to read next.</p>
+          <div style="display:flex;flex-direction:column;gap:12px;width:100%;max-width:340px">
+            <input id="lib-title" type="text" placeholder="book title" aria-label="book title" style="font:inherit;font-size:14px;padding:9px 11px;border:1px solid #e7e5dc;border-radius:2px;background:#fff;color:#1b1b18">
+            <input id="lib-author" type="text" placeholder="author" aria-label="author" style="font:inherit;font-size:14px;padding:9px 11px;border:1px solid #e7e5dc;border-radius:2px;background:#fff;color:#1b1b18">
+            <textarea id="lib-why" rows="3" placeholder="why should i read it?" aria-label="why should i read it?" style="font:inherit;font-size:14px;padding:9px 11px;border:1px solid #e7e5dc;border-radius:2px;background:#fff;color:#1b1b18;resize:vertical"></textarea>
+            <input id="lib-from" type="text" placeholder="who's recommending? (optional)" aria-label="who's recommending?" style="font:inherit;font-size:14px;padding:9px 11px;border:1px solid #e7e5dc;border-radius:2px;background:#fff;color:#1b1b18">
+            <button type="button" data-action="recommend" style="font:inherit;font-size:13px;letter-spacing:.03em;padding:10px 16px;border:1px solid #007a3d;border-radius:2px;background:#007a3d;color:#fff;cursor:pointer;align-self:center">send it over →</button>
+            <p style="font-size:11px;color:#b9b7ae;margin:0;text-align:center">opens your mail, addressed to me.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- FUTURE OF MEANING -->
+    <section class="view meaning" data-view="meaning" hidden>
+      <h2 class="view-title" style="margin-bottom:18px">FUTURE OF MEANING</h2>
+      <a class="meaning-card" href="https://thefutureofmeaning.com/" target="_blank" rel="noopener" aria-label="future of meaning, the website">
+        <img src="assets/img/tiles/future-of-meaning.jpg" alt="a green alpine valley under snowy peaks, with a still turquoise lake">
+        <span class="date-stamp">17. APR. 2027</span>
+      </a>
+      <p>a week of writing in the mountains, that i'm putting together with <a class="ul" href="https://www.linkedin.com/in/lucabrandosanfilippo/" target="_blank" rel="noopener">brando</a>.</p>
+      <p>we want to sit with a few questions, in good company: what happens to meaning from here, how language will change, and who the writer becomes.</p>
+      <p style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px"><a class="btn-link" href="https://thefutureofmeaning.com/" target="_blank" rel="noopener">join the waiting list →</a> <a href="https://thefutureofmeaning.com/" target="_blank" rel="noopener"><span class="ul">thefutureofmeaning.com</span></a></p>
+    </section>
+
+    <!-- CAFFE -->
+    <section class="view" data-view="caffe" hidden>
+    <div style="animation:appear .25s ease">
+      <h2 style="font-family:'Cesca',Georgia,serif;font-weight:normal;letter-spacing:.01em;font-size:clamp(18px,5vw,21px);margin:42px 0 18px">CAFFE'</h2>
+      <p style="max-width:56ch;margin:0 0 14px">if you want to talk, the moka is on the stove. <br>in order of where you'll most likely find me:</p>
+      <ul style="list-style:none;margin:0 0 28px">
+        <li style="padding:3px 0;font-size:14px"><a href="mailto:centini.cesca@gmail.com">mail</a><span style="color:#8f8e88;font-size:12px;margin-left:6px">centini.cesca@gmail.com</span></li>
+        <li style="padding:3px 0;font-size:14px"><a href="#">linkedin</a></li>
+        <li style="padding:3px 0;font-size:14px"><a href="#">instagram</a></li>
+        <li style="padding:3px 0;font-size:14px"><a href="#">x</a><span style="color:#8f8e88;font-size:12px;margin-left:6px">previously known as twitter</span></li>
+        <li style="padding:3px 0;font-size:14px"><a href="#">youtube</a></li>
+        <li style="padding:3px 0;font-size:14px"><a href="#/where" style="cursor:pointer">where i am</a><span style="color:#8f8e88;font-size:12px;margin-left:6px">in case we're in the same city</span></li>
+      </ul>
+    </div>
+    </section>
+
+    <!-- WHERE -->
+    <section class="view" data-view="where" hidden>
+      <h2 class="view-title">WHERE IN THE WORLD</h2>
+      <p class="view-lede">i'm constantly everywhere. this is where, city by city, so that if we end up in the same place we can share a caffé.</p>
+
+      <section class="where-now">
+        <div>
+          <span class="label">i'm currently in:</span>
+          <span class="where-now-place" id="where-now-place"></span>
+        </div>
+        <div class="where-now-side">
+          <span id="where-now-until"></span>
+          <span id="where-now-next" class="green"></span>
+        </div>
+      </section>
+
+      <section class="ribbon-wrap">
+        <div class="ribbon" id="where-ribbon"></div>
+        <p class="small muted">the line is home, in <span id="where-home-city"></span>. the green stretches are where i'll be away.</p>
+      </section>
+
+      <section class="where-list">
+        <h3 class="label">coming up</h3>
+        <ol id="where-stops"></ol>
+      </section>
+
+      <section class="where-form">
+        <h3 class="label">are we in the same city?</h3>
+        <p class="small muted">tell me where you live, and i'll write to you when i'm around.</p>
+        <div class="form">
+          <label for="where-city" class="sr-only">your city</label>
+          <input id="where-city" type="text" placeholder="your city" autocomplete="address-level2">
+          <p role="status" id="where-match" class="where-match" hidden></p>
+          <label for="where-name" class="sr-only">your name</label>
+          <input id="where-name" type="text" placeholder="your name" autocomplete="name">
+          <button type="button" class="btn" data-action="where-send">let me know →</button>
+          <p class="tiny muted center">opens your mail, addressed to me.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- CASE FILES -->
+    <section class="view" data-view="cases" hidden>
+      <div id="cases-index">
+        <h2 class="view-title">CASE FILES</h2>
+        <p class="view-lede">projects i'd love to work on, the resources i'm collecting and the ideas still loose on the desk. open a file. if one is yours too, take the case.</p>
+        <div class="cabinet" id="cabinet"></div>
+        <p class="tiny muted center" style="margin-top:12px">pull a drawer · scroll sideways · hover to lift a file, click to open it.</p>
+
+        <div id="propose" class="propose" hidden>
+          <p class="mono-label">NEW CASE FILE · PROPOSAL</p>
+          <p class="small muted" style="margin:0 0 18px">write your own case. i read every one, and the ones that make me curious get filed in the proposals drawer.</p>
+          <div class="form">
+            <input id="prop-title" type="text" placeholder="case title" aria-label="case title">
+            <textarea id="prop-about" rows="4" placeholder="what's the case about?" aria-label="what's the case about?"></textarea>
+            <textarea id="prop-bring" rows="2" placeholder="what would you bring to it?" aria-label="what would you bring to it?"></textarea>
+            <input id="prop-link" type="text" placeholder="a link, if there's one (optional)" aria-label="a link (optional)">
+            <input id="prop-name" type="text" placeholder="your name" aria-label="your name">
+            <div class="row-center">
+              <button type="button" class="btn-plain" data-action="propose-cancel">cancel</button>
+              <button type="button" class="btn" data-action="propose-send">file it →</button>
+            </div>
+            <p class="tiny muted center">opens your mail, addressed to me.</p>
+          </div>
+        </div>
+      </div>
+      <div id="case-open" hidden></div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="view" data-view="tools" hidden>
+      <h2 class="view-title">TOOLS I LOVE</h2>
+      <ul class="tile-grid" id="tools-grid"></ul>
+    </section>
+
+  </main>
+
+  <dialog class="book-card" id="book-card" aria-labelledby="book-card-title">
+    <button type="button" class="card-close" data-card-close aria-label="close">×</button>
+    <div id="book-card-body"></div>
+  </dialog>
+
+  <footer class="site-footer">this website is my little digital garden · i'm currently in: <a href="#/where" id="footer-city" class="ul"></a></footer>
+
+</div>
+
+<div id="book-tip" class="book-tip" hidden>
+  <span id="book-tip-label"></span>
+  <span class="green">did you read it? tell me about it!</span>
+</div>
+</body>
+</html>
